@@ -1,0 +1,18 @@
+<template>
+  <div class="app-root">
+    <Sidebar />
+    <div class="main-area">
+      <Navbar />
+      <router-view />
+    </div>
+  </div>
+</template>
+
+<script>
+import Sidebar from './components/Sidebar.vue'
+import Navbar from './components/Navbar.vue'
+
+export default {
+  components: { Sidebar, Navbar }
+}
+</script>
